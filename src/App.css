@@ -1,38 +1,89 @@
-.App {
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f0f2f5;
+}
+
+.app {
   text-align: center;
+  margin-top: 50px;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.home h1 {
+  font-size: 40px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.home button {
+  padding: 12px 25px;
+  font-size: 18px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+.chat-container {
+  width: 400px;
+  margin: auto;
+}
+
+.chat-window {
+  height: 350px;
+  border: 1px solid #ccc;
+  background: white;
+  overflow-y: auto;
+  padding: 10px;
+  border-radius: 10px;
+}
+
+.msg {
+  padding: 10px;
+  margin: 6px 0;
+  border-radius: 10px;
+  max-width: 70%;
+}
+
+.you {
+  background: #d1e7dd;
+  margin-left: auto;
+  text-align: right;
+}
+
+.stranger {
+  background: #f8d7da;
+  text-align: left;
+}
+
+.input-area {
+  margin-top: 10px;
+}
+
+.input-area input {
+  width: 55%;
+  padding: 10px;
+}
+
+.input-area button {
+  padding: 10px;
+  margin-left: 5px;
+}
+
+.skip {
+  background: red;
   color: white;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
+/* 📱 Mobile */
+@media (max-width: 500px) {
+  .chat-container {
+    width: 95%;
   }
-  to {
-    transform: rotate(360deg);
+
+  .chat-window {
+    height: 300px;
+  }
+
+  .input-area input {
+    width: 50%;
   }
 }
